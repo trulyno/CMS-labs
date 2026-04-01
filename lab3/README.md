@@ -26,7 +26,7 @@
     | Fișier | Rol |
     |---|---|
     | `style.css` | Foaia de stiluri principală; conține și metadatele temei (Name, Author etc.) |
-    | `functions.php` | Înregistrează funcționalități: scripturi, widget-uri, suport pentru miniaturi etc. |
+    | `functions.php` | Înregistrează stilurilor temei. |
     | `index.php` | Șablon de rezervă (fallback) pentru orice tip de conținut |
     | `header.php` | Antetul paginii – `<head>`, navigare; inclus cu `get_header()` |
     | `footer.php` | Subsolul paginii; inclus cu `get_footer()` |
