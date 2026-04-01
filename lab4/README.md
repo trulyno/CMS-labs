@@ -12,7 +12,7 @@
     cat "define('WP_DEBUG', true);" >> wp-config.php
     ```
 
-2. Am accesat `/wp-content/themes` și am creat folderul pentru un plugin nou
+2. Am accesat `/wp-content/plugins` și am creat folderul pentru un plugin nou
 
     ```bash
     cd themes
