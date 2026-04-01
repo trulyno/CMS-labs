@@ -1,0 +1,229 @@
+/*
+Theme Name: My Theme
+Description: A super basic WordPress theme.
+Version: 1.0
+*/
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+#wrapper {
+    display: flex;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+#content {
+    flex: 1;
+    min-width: 0;
+}
+
+#site-header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #0073aa;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+#site-title a {
+    font-size: 1.75rem;
+    color: #0073aa;
+    font-weight: bold;
+}
+
+#site-description {
+    font-size: 0.875rem;
+    color: #666;
+    margin-top: 0.25rem;
+}
+
+#site-navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+#site-navigation a {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+#site-navigation a:hover {
+    color: #0073aa;
+}
+
+article {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.entry-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.entry-meta {
+    font-size: 0.85rem;
+    color: #888;
+    margin-bottom: 1rem;
+}
+
+.entry-meta .author::before {
+    content: ' · ';
+}
+
+.entry-summary {
+    margin-bottom: 1rem;
+}
+
+.entry-content {
+    line-height: 1.8;
+}
+
+.entry-content p,
+.entry-content ul,
+.entry-content ol {
+    margin-bottom: 1rem;
+}
+
+.read-more {
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    background: #0073aa;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 0.875rem;
+}
+
+.read-more:hover {
+    background: #005a87;
+    text-decoration: none;
+}
+
+#sidebar {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+#sidebar .widget {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+#sidebar .widget-title {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #eee;
+    color: #0073aa;
+}
+
+#comments {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+#comments h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.comment {
+    border-bottom: 1px solid #eee;
+    padding: 1rem 0;
+}
+
+.comment:last-child {
+    border-bottom: none;
+}
+
+.comment-author {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+.comment-meta {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+
+.comment-respond {
+    margin-top: 1.5rem;
+}
+
+.comment-respond h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+#site-footer {
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.875rem;
+    margin-top: 3rem;
+}
+
+@media ( max-width: 768px ) {
+    #wrapper {
+        flex-direction: column;
+    }
+
+    #sidebar {
+        width: 100%;
+    }
+
+    #site-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #site-navigation ul {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+}
