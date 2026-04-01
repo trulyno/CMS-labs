@@ -15,7 +15,7 @@
 2. Am accesat `/wp-content/plugins` și am creat folderul pentru un plugin nou
 
     ```bash
-    cd themes
+    cd plugins
     sudo mkdir usm-notes
     ```
 
