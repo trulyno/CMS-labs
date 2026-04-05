@@ -35,7 +35,7 @@
 
     ![](img/plugin_activated.png)
 
-5. Ceez câteva notițe pentru a testa funcționalitatea
+5. Creez câteva notițe pentru a testa funcționalitatea
 
     ![](img/plugin_creation.png)
     ![](img/all_notes.png)
@@ -45,14 +45,17 @@
     ![](img/notes_page.png)
     ![](img/notes_view.png)
 
-## întrebări de control
+## Întrebări de control
 
 1. Care este diferența esențială dintre o taxonomie personalizată și un metacâmp? Oferă un exemplu când este mai potrivit să folosești taxonomie și când metadate.
-Taxonomia este sistemul de clasificare și grupare a elementelor, pe când metacâmpul este o dată specifică unui element. Taxonomia obține URL propriu `/categorie/element`.
-De exemplu, ai putea folosi taxonomia pentru a separa paginile unui blog de programare pe limbajul de programare, iar metacâmp pentru tehnica discutată în pagina blogului.
+
+    Taxonomia este sistemul de clasificare și grupare a elementelor, pe când metacâmpul este o dată specifică unui element. Taxonomia obține URL-ul propriu `/categorie/element`.
+    De exemplu, ai putea folosi taxonomia pentru a separa paginile unui blog de programare pe limbajul de programare, iar metacâmp pentru tehnica discutată în pagina blogului.
 
 2. De ce este necesar `nonce` la salvarea metacâmpurilor și ce se întâmplă dacă nu este verificat?
-Fără nonce, oricine ar putea trimite cereri POST la wp-admin/post.php și să modifice metacâmpurile postărilor cum ar dori. Dacă nu verificăm nonce, site-ul ar fi vulnerabil la atacuri CSRF.
+
+    Fără nonce, oricine ar putea trimite cereri POST la wp-admin/post.php și să modifice metacâmpurile postărilor cum ar dori. Dacă nu verificăm nonce, site-ul ar fi vulnerabil la atacuri CSRF.
 
 3. Care sunt cei mai importanți parametri ai register_post_type() și register_taxonomy() pentru frontend și UX (numește cel puțin trei și explică de ce)?
-Cei mai importanți parametrii sunt `labels` - definește textele vizibile în interfața admin, `public` - controlează dacă conținutul este vizibil pe frontend, `rewrite` - definește structura URL-urilor permanente, și `supports` - activează funcționalitățile editorului de acest tip.
+
+    Cei mai importanți parametrii sunt `labels` - definește textele vizibile în interfața admin, `public` - controlează dacă conținutul este vizibil pe frontend, `rewrite` - definește structura URL-urilor permanente, și `supports` - activează funcționalitățile editorului de acest tip.

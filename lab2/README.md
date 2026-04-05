@@ -5,7 +5,7 @@
 
 ## Efectuarea lucrării
 
-1. Am visitat apachefriends.org pentru a descarca xampp
+1. Am vizitat apachefriends.org pentru a descărca xampp
 
 2. Am instalat xampp
 
@@ -17,15 +17,15 @@
     sudo /opt/lampp/manager-linux-x64.run
     ```
 
-3. Am startat serverele Apache, MySQL și ProFTB
+3. Am startat serverele Apache, MySQL și ProFTPD
 
     ![](img/xampp_servers.png)
 
-4. Pentru a testa că xampp servește site-ul, am navigat la `localhost` în broser
+4. Pentru a testa că xampp servește site-ul, am navigat la `localhost` în browser
 
     ![](img/xampp_localhost.png)
 
-5. Pentru a preveni unele probleme pe linux, setez urmatoarele permisiuni
+5. Pentru a preveni unele probleme pe linux, setez următoarele permisiuni
 
     ```bash
     sudo chown -R trulyno:daemon /opt/lampp/htdocs
@@ -36,7 +36,7 @@
 
     ![](img/database_creation.png)
 
-7. Am descarcat wordpress de pe wordpress.org și îl plasez in xampp
+7. Am descărcat wordpress de pe wordpress.org și îl plasez în xampp
 
     ```bash
     unzip wordpress-6.9.4.zip
@@ -48,12 +48,12 @@
 
     ![](img/wordpress_creation.png)
 
-9. După instalare, creez un site și setez utilizatorul în WordPress. După acea pot accesa dashboard-ul
+9. După instalare, creez un site și setez utilizatorul în WordPress. După aceea pot accesa dashboard-ul
 
     ![](img/wordpress_site.png)
     ![](img/wordpress_dashboard.png)
 
-10. În WordPress, nagivez la Settings/General și ajustez fulsul orar
+10. În WordPress, navighez la Settings/General și ajustez fusul orar
 
 11. Apoi, navigez la Settings/Permalinks și selectez opțiunea Post
 
@@ -81,13 +81,16 @@
 
     ![](img/wordpress_post.png)
 
-## întrebări de control
+## Întrebări de control
 
 1. Ce face o temă în WordPress și ce face un plugin?
-O temă setează aspectul vizual al site-ului, însă un plugin adaugă funcționalități pe site.
+
+    O temă setează aspectul vizual al site-ului, însă un plugin adaugă funcționalități pe site.
 
 2. De ce nu se pierde conținutul site-ului atunci când se schimbă tema?
-Deoarece conținutul este stocat aparte de temă, în baza de date. Tema doar utilizează conținutul și îl afișează.
+
+    Deoarece conținutul este stocat aparte de temă, în baza de date. Tema doar utilizează conținutul și îl afișează.
 
 3. Cum se poate modifica aspectul site-ului fără a edita codul?
-Poți modifica aspectul prin editorul WordPress, plugin-uri de page building și opțiuni avansate a temelor.
+
+    Poți modifica aspectul prin editorul WordPress, plugin-uri de page building și opțiuni avansate ale temelor.

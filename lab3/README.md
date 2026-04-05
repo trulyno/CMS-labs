@@ -26,7 +26,7 @@
     | Fișier | Rol |
     |---|---|
     | `style.css` | Foaia de stiluri principală; conține și metadatele temei (Name, Author etc.) |
-    | `functions.php` | Înregistrează stilurilor temei. |
+    | `functions.php` | Înregistrează stilurile temei. |
     | `index.php` | Șablon de rezervă (fallback) pentru orice tip de conținut |
     | `header.php` | Antetul paginii – `<head>`, navigare; inclus cu `get_header()` |
     | `footer.php` | Subsolul paginii; inclus cu `get_footer()` |
@@ -44,16 +44,20 @@
 
     ![](img/theme_applied.png)
 
-## întrebări de control
+## Întrebări de control
 
 1. Care sunt cele două fișiere obligatorii pentru orice temă WordPress?
-Orice temă WordPress necesită `style.css` cu metadatele temei și `index.php` care conține șablonul de rezervă.
+
+    Orice temă WordPress necesită `style.css` cu metadatele temei și `index.php` care conține șablonul de rezervă.
 
 2. Cum se includ părțile comune ale șabloanelor (header, footer, sidebar)?
-WordPress oferă funcții native pentru a include aceste componente, precum `get_header()`, `get_footer()` și `get_sidebar()`.
+
+    WordPress oferă funcții native pentru a include aceste componente, precum `get_header()`, `get_footer()` și `get_sidebar()`.
 
 3. Care este diferența dintre index.php, single.php și page.php?
-`index.php` este pagina de fallback, `single.php` afișează un articol, iar `page.php` afișează o pagină statică individuală.
+
+    `index.php` este pagina de fallback, `single.php` afișează un articol, iar `page.php` afișează o pagină statică individuală.
 
 4. Care este rolul fișierului functions.php într-o temă?
-`functions.php` conține funcționalitățile site-ului, precum încărcarea temei, asemenea unui plugin.
+
+    `functions.php` conține funcționalitățile site-ului, precum încărcarea temei, asemenea unui plugin.
